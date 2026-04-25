@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Diana Lace Davidova — Head of Operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #fafafa;
+    --ink: #0a0a0a;
+    --ink-2: #404040;
+    --ink-3: #737373;
+    --ink-4: #a3a3a3;
+    --line: #ebebeb;
+    --line-strong: #1a1a1a;
+    --terracotta: #b8553d;
+    --terracotta-soft: #f5e6e1;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection { background: var(--terracotta); color: #fff; }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 80px 56px 120px;
+  }
+
+  /* ==================== TYPOGRAPHY ==================== */
+  .eyebrow {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+
+  .eyebrow.accent { color: var(--terracotta); }
+
+  /* ==================== HERO ==================== */
+  .hero {
+    padding: 40px 0 72px;
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 56px;
+    gap: 24px;
+  }
+
+  .monogram {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .monogram em {
+    color: var(--terracotta);
+    font-style: italic;
+  }
+
+  .nav-meta {
+    display: flex;
+    gap: 28px;
+    font-size: 12px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+  }
+
+  h1.name {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(72px, 11vw, 156px);
+    line-height: 0.92;
+    letter-spacing: -0.025em;
+    margin-bottom: 36px;
+  }
+
+  h1.name em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .hero-row {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    margin-top: 48px;
+    align-items: end;
+  }
+
+  .role-line {
+    font-family: 'Instrument Serif', serif;
+    font-size: 28px;
+    line-height: 1.25;
+    color: var(--ink);
+    font-weight: 400;
+  }
+
+  .role-line em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .contact-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    text-align: right;
+  }
+
+  .contact-stack .label {
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 10px;
+  }
+
+  .contact-stack a {
+    color: var(--ink);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .contact-stack a:hover { color: var(--terracotta); }
+
+  /* ==================== SECTION ==================== */
+  section {
+    padding: 96px 0 0;
+  }
+
+  .section-head {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 48px;
+    align-items: baseline;
+    margin-bottom: 56px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .section-head .num {
+    font-family: 'Instrument Serif', serif;
+    font-size: 18px;
+    color: var(--terracotta);
+    font-style: italic;
+  }
+
+  .section-head h2 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 64px);
+    letter-spacing: -0.02em;
+    line-height: 1.0;
+  }
+
+  .section-head h2 em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  /* ==================== ABOUT ==================== */
+  .about {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 48px;
+  }
+
+  .about-lead {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(24px, 3vw, 36px);
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    max-width: 720px;
+    font-weight: 400;
+  }
+
+  .about-lead em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .about-body {
+    margin-top: 32px;
+    font-size: 16px;
+    color: var(--ink-2);
+    max-width: 640px;
+    line-height: 1.7;
+  }
+
+  .about-body p + p { margin-top: 16px; }
+
+  .about-body em {
+    color: var(--ink);
+    font-style: italic;
+    font-family: 'Instrument Serif', serif;
+    font-size: 17px;
+  }
+
+  .stats {
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .stat {
+    padding: 28px 24px;
+    border-right: 1px solid var(--line);
+  }
+
+  .stat:last-child { border-right: none; }
+
+  .stat .num {
+    font-family: 'Instrument Serif', serif;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--ink);
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .stat .num em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .stat .label {
+    font-size: 12px;
+    color: var(--ink-3);
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* ==================== EXPERIENCE ==================== */
+  .experience-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .company {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 48px;
+    padding: 36px 0;
+    border-top: 1px solid var(--line);
+    transition: background 0.2s;
+  }
+
+  .company:last-child { border-bottom: 1px solid var(--line); }
+
+  .company:hover {
+    background: var(--bg-alt);
+  }
+
+  .company-meta .name {
+    font-family: 'Instrument Serif', serif;
+    font-size: 24px;
+    color: var(--ink);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+  }
+
+  .company-meta .tenure {
+    font-size: 12px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .roles {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .role {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .role-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .role-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+
+  .role-name em {
+    color: var(--terracotta);
+    font-style: italic;
+    font-weight: 400;
+    font-family: 'Instrument Serif', serif;
+    font-size: 18px;
+  }
+
+  .role-dates {
+    font-size: 12px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  .role-desc {
+    font-size: 14.5px;
+    color: var(--ink-2);
+    line-height: 1.65;
+    max-width: 720px;
+  }
+
+  .role-desc em {
+    color: var(--terracotta);
+    font-style: normal;
+    font-weight: 500;
+  }
+
+  /* ==================== SKILLS ==================== */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .skills-col h3 {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .skills-col h3 em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .skill-list,
+  .lang-list,
+  .award-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .skill-list li {
+    font-size: 14px;
+    color: var(--ink-2);
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .skill-list li:first-child { border-top: 1px solid var(--line-strong); }
+  .skill-list li:last-child { border-bottom: 1px solid var(--line); }
+
+  .lang-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+  }
+
+  .lang-list li:first-child { border-top: 1px solid var(--line-strong); }
+  .lang-list li:last-child { border-bottom: 1px solid var(--line); }
+
+  .lang-list .level {
+    font-size: 11px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .award-list li {
+    padding: 16px 0;
+    border-top: 1px solid var(--line-strong);
+  }
+
+  .award-name {
+    font-family: 'Instrument Serif', serif;
+    font-size: 24px;
+    color: var(--ink);
+    margin-bottom: 6px;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+  }
+  .award-name em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+  .award-detail {
+    font-size: 11px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    line-height: 1.5;
+  }
+
+  /* ==================== EDUCATION ==================== */
+  .edu-row {
+    display: grid;
+    grid-template-columns: 200px 1fr auto;
+    gap: 48px;
+    padding: 32px 0;
+    border-top: 1px solid var(--line-strong);
+    border-bottom: 1px solid var(--line-strong);
+    align-items: baseline;
+  }
+
+  .edu-school {
+    font-family: 'Instrument Serif', serif;
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .edu-school em {
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  .edu-degree {
+    font-size: 12px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    text-align: right;
+    line-height: 1.6;
+  }
+
+  /* ==================== FOOTER ==================== */
+  footer {
+    margin-top: 120px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+  }
+
+  footer a {
+    color: var(--ink);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  footer a:hover { color: var(--terracotta); }
+
+  footer .right { text-align: right; }
+
+  /* ==================== RESPONSIVE ==================== */
+  @media (max-width: 880px) {
+    .container { padding: 48px 28px 80px; }
+
+    .hero-top { flex-direction: column; gap: 16px; }
+    .nav-meta { flex-wrap: wrap; gap: 16px; }
+
+    .hero-row {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: flex-start;
+    }
+    .contact-stack { text-align: left; align-items: flex-start; }
+
+    .section-head,
+    .about,
+    .company,
+    .skills-grid,
+    .edu-row {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+
+    .role-top { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .edu-degree { text-align: left; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .company:hover { background: transparent; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- ============== HERO ============== -->
+  <header class="hero">
+    <div class="hero-top">
+      <div class="monogram">D <em>L</em> D — <span style="color: var(--ink-3);">Curriculum Vitae</span></div>
+      <div class="nav-meta">
+        <span>Latvia · 2026</span>
+      </div>
+    </div>
+
+    <h1 class="name">Diana Lace<br/><em>Davidova</em></h1>
+
+    <div class="hero-row">
+      <p class="role-line">
+        Head of <em>Operations</em> at Whimsical.<br/>
+        Angel investor. Author of the <em>Operations&nbsp;Optimist</em> newsletter.
+      </p>
+      <div class="contact-stack">
+        <span class="label">Email</span>
+        <a href="mailto:dlacedavidova@gmail.com">dlacedavidova@gmail.com</a>
+        <span class="label" style="margin-top:10px;">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/dianalaced" target="_blank" rel="noopener">linkedin.com/in/dianalaced</a>
+        <span class="label" style="margin-top:10px;">Newsletter</span>
+        <a href="https://operationsoptimist.substack.com" target="_blank" rel="noopener">operationsoptimist.substack.com</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============== ABOUT ============== -->
+  <section id="about">
+    <div class="section-head">
+      <div class="num">01 — Profile</div>
+      <h2>A bridge between<br/><em>operations</em> and the<br/>people doing the work.</h2>
+    </div>
+
+    <div class="about">
+      <div class="eyebrow">About</div>
+      <div>
+        <p class="about-lead">
+          I oversee <em>operations, finance and people</em> at Whimsical — removing operational hurdles so the tech team can focus on building.
+        </p>
+        <div class="about-body">
+          <p>
+            That means scaling processes, ensuring compliance across geos, and shaping a remote-first culture where people can thrive.
+          </p>
+          <p>
+            Beyond Whimsical, I do venture scouting and early-stage investing with Superangel and Bad Ideas Fund — and I write a weekly Operations-focused newsletter, <em>Operations Optimist</em>, for fellow ops people building modern companies.
+          </p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="num">10<em>+</em></div>
+            <div class="label">Years across ops, finance &amp; venture</div>
+          </div>
+          <div class="stat">
+            <div class="num">40<em>+</em></div>
+            <div class="label">Investments contributed to</div>
+          </div>
+          <div class="stat">
+            <div class="num">7</div>
+            <div class="label">Countries reached via portfolio</div>
+          </div>
+          <div class="stat">
+            <div class="num">3</div>
+            <div class="label">Languages spoken fluently</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== EXPERIENCE ============== -->
+  <section id="experience">
+    <div class="section-head">
+      <div class="num">02 — Experience</div>
+      <h2>Where I've <em>worked</em>.</h2>
+    </div>
+
+    <div class="experience-list">
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Whimsical</div>
+          <div class="tenure">2022 — Now · 4 yrs 4 mos</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name"><em>Head of Operations</em></div>
+              <div class="role-dates">Jul 2024 — Present</div>
+            </div>
+            <p class="role-desc">
+              Lead the team that keeps a distributed tech company running smoothly — finance, legal, people, operations, and customer experience. Focused on removing operational hurdles so the tech team can ship: scaling processes, ensuring compliance across geographies, and building a remote-first culture where people can thrive.
+            </p>
+          </div>
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name">Head of People</div>
+              <div class="role-dates">Jan 2023 — Jul 2024</div>
+            </div>
+          </div>
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name">Operations Manager</div>
+              <div class="role-dates">Aug 2022 — Jan 2023</div>
+            </div>
+          </div>
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name">Business Operations &amp; Finance Lead</div>
+              <div class="role-dates">Jan 2022 — Aug 2022</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">BADideas.fund</div>
+          <div class="tenure">2022 — Now · 3 yrs 11 mos</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name"><em>Angel Investor</em></div>
+              <div class="role-dates">Jun 2022 — Present</div>
+            </div>
+            <p class="role-desc">
+              One of the early investors and members of the investment committee. Now continuing as an angel investor with a focus on tech and female-led companies. Beyond capital, I teach at the Fund's Fundraising School, supporting early-stage founders in demystifying the world of fundraising.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Superangel</div>
+          <div class="tenure">2020 — 2022 · 2 yrs 4 mos</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name"><em>Deal Manager</em> · Venture Partner</div>
+              <div class="role-dates">Sep 2020 — Dec 2022</div>
+            </div>
+            <p class="role-desc">
+              Helped shape early investment decisions by screening thousands of deals, interviewing founders, and participating in the investment committee. Contributed to building a portfolio that now includes unicorns and market leaders like <em>Bolt, Veriff, Starship</em>, and many more.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Stockholm School of Economics in Riga</div>
+          <div class="tenure">2020 — 2022 · 2 yrs</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name">Visiting Lecturer · Introduction to Entrepreneurship</div>
+              <div class="role-dates">2020 — 2022</div>
+            </div>
+            <p class="role-desc">
+              Part of the team delivering the Introduction to Entrepreneurship course, guiding students through the essentials of starting and validating new business ideas.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Latvian Startup Association — Startin.LV</div>
+          <div class="tenure">2020 — 2021 · 1 yr 1 mo</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name"><em>CEO</em></div>
+              <div class="role-dates">Mar 2020 — Mar 2021</div>
+            </div>
+            <p class="role-desc">
+              Took over leadership of the Latvian Startup Association the same week Covid hit. Focused on supporting startups through uncertainty, advocating for the ecosystem, working on stock option regulation, and fundraising for the association.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Overkill Ventures</div>
+          <div class="tenure">2017 — 2020 · 3 yrs</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name"><em>Investment &amp; Operations Director</em></div>
+              <div class="role-dates">2017 — 2020</div>
+            </div>
+            <p class="role-desc">
+              Began my venture career at Overkill, a micro VC backed by Latvian telco Tet and Altum. Helped establish the fund's processes and systems from the ground up — enabling the screening of thousands of deals, running due diligence, and ultimately making more than <em>40 investments</em>. The fund supported startups across 7 countries, achieved several exits, and completed its investment cycle.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="company">
+        <div class="company-meta">
+          <div class="name">Edurio</div>
+          <div class="tenure">2016 — 2017 · 1 yr</div>
+        </div>
+        <div class="roles">
+          <div class="role">
+            <div class="role-top">
+              <div class="role-name">Business Development &amp; Operations</div>
+              <div class="role-dates">2016 — 2017 · London / Riga</div>
+            </div>
+            <p class="role-desc">
+              A business development generalist role combining SDR activities with cold outreach. Highlights included representing the company at London's BETT and the Dubai Education Fair, where I built relationships with partners and customers.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============== SKILLS / LANGUAGES / AWARDS ============== -->
+  <section id="skills">
+    <div class="section-head">
+      <div class="num">03 — At a glance</div>
+      <h2>Skills, languages,<br/><em>recognition</em>.</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="eyebrow">Reference</div>
+
+      <div class="skills-col">
+        <h3>Top <em>skills</em></h3>
+        <ul class="skill-list">
+          <li>Operations</li>
+          <li>Finance</li>
+          <li>People &amp; culture</li>
+          <li>Strategic planning</li>
+          <li>Venture capital</li>
+          <li>Remote-first leadership</li>
+        </ul>
+      </div>
+
+      <div class="skills-col">
+        <h3><em>Languages</em></h3>
+        <ul class="lang-list">
+          <li><span>Latvian</span><span class="level">Native</span></li>
+          <li><span>English</span><span class="level">Professional</span></li>
+          <li><span>German</span><span class="level">Limited</span></li>
+        </ul>
+      </div>
+
+      <div class="skills-col">
+        <h3>Honors</h3>
+        <ul class="award-list">
+          <li>
+            <div class="award-name"><em>Forbes</em> 30 Under 30</div>
+            <div class="award-detail">Recognized for impact in venture &amp; ops</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== EDUCATION ============== -->
+  <section id="education">
+    <div class="section-head">
+      <div class="num">04 — Education</div>
+      <h2>Where I <em>studied</em>.</h2>
+    </div>
+
+    <div class="edu-row">
+      <div class="eyebrow">Bachelor's</div>
+      <div class="edu-school">Stockholm School of Economics<br/><em>in Riga</em></div>
+      <div class="edu-degree">Economics<br/>Rīgas Ekonomikas augstskola</div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© Diana Lace Davidova · Latvia</span>
+    <span class="right">
+      <a href="mailto:dlacedavidova@gmail.com">dlacedavidova@gmail.com</a>
+      &nbsp;·&nbsp;
+      <a href="https://operationsoptimist.substack.com" target="_blank" rel="noopener">Operations Optimist</a>
+    </span>
+  </footer>
+
+</div>
+
+</body>
+</html>
